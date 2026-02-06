@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-NURJ830324HDFXML08
+NURJ830324HDFXML08
